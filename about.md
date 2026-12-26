@@ -1,6 +1,6 @@
 ---
 layout: page
-title: 碎碎念
+title: 关于我
 description: Self introduction.
 banner_image: 
 ---
