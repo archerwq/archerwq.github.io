@@ -1,6 +1,6 @@
 ---
 layout: post
-title: 我的编程史
+title: 我的编程之旅
 date: 2026-12-26
 banner_image: 035LBPuaRJN6tXdZ2ENsS5.jpg
 tags: [Thoughts, Tech]
@@ -22,4 +22,4 @@ tags: [Thoughts, Tech]
 
 直到最近一年，编程迎来了AI Agent时代，软件开发不再需要亲自手写代码，只要理解需求，然后跟AI一起把架构设计好，让AI去实现就好，甚至不需要打字，直接跟AI语音对话就行。最近听了一期播客，是[Lex对Claude Code负责人的采访](https://podcasts.apple.com/cn/podcast/874-lex-claude-code%E8%B4%9F%E8%B4%A3%E4%BA%BA-%E4%B8%80%E4%B8%AA%E5%B7%A5%E7%A8%8B%E5%B8%88%E7%9A%84%E4%BA%A7%E5%87%BA%E9%A1%B6%E8%BF%87%E5%8E%BB10%E5%88%B0100%E4%BA%BA/id1850900599?i=1000808664359)，谈到自己如何从IDE转向把代码交给Claude，也讲述了让Claude自动写功能、审查代码并完成安全检查的工作流，以及如何让Agent长时间自主运行、多个Agent如何协作，又如何在自动化中构建安全防线。观点很明确：以后写软件不再是专业背景的人的专利，以后人人都是软件的生产者，编程平权了。从这两年AI的发展趋势看，个人觉得这几乎是必然了。
 
-从学打字开始学编程，到不用打字就能编程，想想这是一段多么奇妙的经历！
+马上要到来的2027年，AI必然会对软件工程师这个职业带来更大变数，想想还挺期待的。

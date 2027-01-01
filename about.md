@@ -1,6 +1,6 @@
 ---
 layout: page
-title: 关于我
+title: About Me
 description: Self introduction.
 banner_image: 
 ---
